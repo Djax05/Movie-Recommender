@@ -307,10 +307,3 @@ The Docker image includes:
 - optimized layer caching for faster builds
 - Health checks for monitoring
 
-## License
-
-[Add your license information here]
-
-## Author
-
-[Add author information here]
