@@ -4,7 +4,7 @@ import unicodedata
 
 def clean_text(text):
     text = text.replace('|', ' ')
-    text.lower()
+    text = text.lower()
     return text
 
 
